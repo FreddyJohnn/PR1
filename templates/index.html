@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información del Sistema Flask</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Información del Sistema y Conexión</h1>
+
+        <ul class="info-list">
+            <li><strong>Sistema Operativo:</strong> {{ so }}</li>
+            <li><strong>Fecha y Hora Actual:</strong> {{ fecha_hora }}</li>
+            <li><strong>Ruta de Ejecución:</strong> {{ ruta }}</li>
+            <li><strong>Usuario del Sistema:</strong> {{ usuario }}</li>
+            <li><strong>Dirección IP del Cliente:</strong> {{ ip_cliente }}</li>
+        </ul>
+    </div>
+</body>
+</html>
